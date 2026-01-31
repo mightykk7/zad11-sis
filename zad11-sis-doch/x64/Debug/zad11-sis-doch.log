@@ -1,0 +1,3 @@
+﻿  zad11-sis-doch.cpp
+C:\projects\zad11-sis\zad11-sis-doch\zad11-sis-doch.cpp(53,25): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+  zad11-sis-doch.vcxproj -> C:\projects\zad11-sis\x64\Debug\zad11-sis-doch.exe
